@@ -1,3 +1,4 @@
 .DS_Store
+secretapi
 
-# .gitignore file
+# .gitignore file 當資料在工作區的時候才有效
